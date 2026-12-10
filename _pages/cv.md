@@ -43,10 +43,9 @@ University of Chinese Academy of Sciences:
 - Advanced Probability (Fall 2023, Fall 2022)  
 
 ## Professional Service
+- Reviewer, International Conference on Learning Representations (ICLR), 2027, 2026, 2025
 - Reviewer, Neural Information Processing Systems (NeurIPS), 2026
-- Reviewer, International Conference on Learning Representations (ICLR), 2026
 - Reviewer, International Conference on Artificial Intelligence and Statistics (AISTATS), 2026
-- Reviewer, International Conference on Learning Representations (ICLR), 2025
 
 ## Open-source Contributions
 

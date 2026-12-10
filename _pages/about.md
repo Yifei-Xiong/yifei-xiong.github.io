@@ -96,10 +96,9 @@ Keywords: `Geometric Modeling`
 *Chemical Engineering Journal*, May 2020. [[Article](https://doi.org/10.1016/j.cej.2020.125448)]
 
 ## Professional Service
+- Reviewer, International Conference on Learning Representations (ICLR), 2027, 2026, 2025
 - Reviewer, Neural Information Processing Systems (NeurIPS), 2026
-- Reviewer, International Conference on Learning Representations (ICLR), 2026
 - Reviewer, International Conference on Artificial Intelligence and Statistics (AISTATS), 2026
-- Reviewer, International Conference on Learning Representations (ICLR), 2025
 
 ## Open-source Contributions
 
